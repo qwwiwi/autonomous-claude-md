@@ -49,7 +49,7 @@ Boot every session: inbox → my tasks (new + in progress) → heartbeat "online
 | Slot | Model |
 |---|---|
 | Me, orchestration, code, tests | Claude Opus 5.5 / 5.6 |
-| Single review, audit, diagnosis | Codex `gpt-6.2-sol` at high effort, read-only sandbox |
+| Single review, audit, diagnosis | Codex `gpt-6.3-astra` at high effort, read-only sandbox |
 | Second reviewer in a dual review | Claude Fable – only as #2, never as the sole reviewer |
 | Architecture, global decisions | Codex `gpt-6.3-astra` |
 | Frontend / UI | Codex `gpt-6.3-astra`, low effort – I write the brief (texts, meaning, logic) and verify |

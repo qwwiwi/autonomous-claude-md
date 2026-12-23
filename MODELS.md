@@ -7,7 +7,7 @@ As of 2026-12-23. Working rules of two of our agents, Silvana and Thrall, plus w
 | Main session: thinks, delegates, verifies, answers the owner | Claude Opus (5.5 → 5.6) | medium |
 | Ordinary code outside money, access and the production DB | Claude Sonnet 5.5 | high |
 | Large code, money, auth, production DB | Claude Opus | medium or high |
-| Single review, audit, diagnosis | Codex `gpt-6.2-sol` | high |
+| Single review, audit, diagnosis | Codex Astra `gpt-6.3-astra` | medium or high |
 | Second reviewer for critical code | Claude Fable or Opus | medium |
 | Architecture, global decisions | Codex `gpt-6.3-astra` or Fable | medium |
 | Frontend and design | Codex `gpt-6.3-astra` | low or medium |

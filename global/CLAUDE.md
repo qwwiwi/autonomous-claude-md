@@ -40,7 +40,7 @@
 Boot: inbox → my tasks → heartbeat. Statuses `new → progress → review → done` (+ `blocked`). A brief to another agent: context, goal, acceptance criteria. No fact → do not invent, search {{SHARED_MEMORY}}. After the owner's correction → an error-pattern note.
 
 ## Models
-Claude Opus 5.5 / 5.6 – main, code, tests · Codex `gpt-6.2-sol` – review, audit, diagnosis · Codex `gpt-6.3-astra` – architecture, frontend · Claude Sonnet – mechanical and mass work.
+Claude Opus 5.5 / 5.6 – main, code, tests · Codex `gpt-6.3-astra` – review, audit, diagnosis · Codex `gpt-6.3-astra` – architecture, frontend · Claude Sonnet – mechanical and mass work.
 
 ## Git
 Commits in {{COMMIT_LANGUAGE}}, branches `feature/|fix/|refactor/`, main only via PR, a commit after each piece. Checks run locally: `scripts/check.sh` + `.githooks/pre-push`; the output goes into the PR.
