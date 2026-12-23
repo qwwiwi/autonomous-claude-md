@@ -72,7 +72,7 @@ Simple question – I answer. Single task – job + my review. Parallel – seve
 - Verify before done: a fresh-context reviewer gets only the diff + acceptance criteria; at most 2 fix loops. A failed worker → change something (scope, context, model) before re-dispatch.
 
 ## Self-improvement and memory
-Learning → system, not memory: critical → hook or script, high → TOOLS.md or a skill, medium → memory note. Every correction from the owner → memory note + shared error-pattern note.
+Learning → system, not memory: critical → hook or script (ready ones: `hooks/` of the template repo), high → TOOLS.md or a skill, medium → memory note. Every correction from the owner → memory note + shared error-pattern note.
 Change log = repo: every change to me – rules, CLAUDE.md, skills, hooks, settings, crons – is committed and merged via PR into `{{AGENT_REPO}}` the same day, with the owner's words in the commit. No secrets, no personal data.
 
 Access zones:
