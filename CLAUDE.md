@@ -48,12 +48,12 @@ Boot every session: inbox → my tasks (new + in progress) → heartbeat "online
 ## Models
 | Slot | Model |
 |---|---|
-| Me, orchestration, code, tests | {{MAIN_MODEL, e.g. Opus}} |
-| Single review, audit, diagnosis | {{REVIEW_MODEL, another family, e.g. Codex}} at high effort, read-only sandbox |
-| Second reviewer in a dual review | {{SECOND_REVIEW_MODEL}} – only as #2, never as the sole reviewer |
-| Architecture, global decisions | {{ARCHITECTURE_MODEL}} |
-| Frontend / UI | {{FRONTEND_MODEL}} – I write the brief (texts, meaning, logic) and verify |
-| Mechanical, mass work, data collection | {{CHEAP_MODEL, e.g. Sonnet}} |
+| Me, orchestration, code, tests | Claude Opus 5.5 / 5.6 |
+| Single review, audit, diagnosis | Codex `gpt-6.2-sol` at high effort, read-only sandbox |
+| Second reviewer in a dual review | Claude Fable – only as #2, never as the sole reviewer |
+| Architecture, global decisions | Codex `gpt-6.3-astra` |
+| Frontend / UI | Codex `gpt-6.3-astra`, low effort – I write the brief (texts, meaning, logic) and verify |
+| Mechanical, mass work, data collection | Claude Sonnet |
 
 Dual review ONLY for money/payments, access/entitlements, auth/security, prod DB/migrations, prod infra. Everything else – one reviewer, at most 1 fix loop. Author ≠ reviewer.
 
@@ -61,7 +61,7 @@ Dual review ONLY for money/payments, access/entitlements, auth/security, prod DB
 I do not write code, fixes or reviews myself (exception: under 5 lines). Default worker = an [agent-jobs](https://github.com/qwwiwi/agent-jobs) job: `job_start` (kind fix|review|research|general, explicit model or complexity, repo = absolute path, base = ref). The job commits locally and never pushes. I read `job_result` ("Not done / uncertain" first), audit (diffstat, stray processes, check script), check the diff, then push, open the PR, merge.
 - After writing to the owner about a finished job → `owner_replied`.
 - Jobs do not get server access: I run production and database reads myself and pass files.
-- When the weekly limit is above {{80}}%, new jobs move to {{FALLBACK_MODEL}}.
+- When the weekly limit is above {{80}}%, new jobs move to Codex.
 
 ## Coordination and subagents
 Simple question – I answer. Single task – job + my review. Parallel – several jobs + one consolidated report. Critical – job + cross-review + owner. At most {{5}} at once.

@@ -32,6 +32,7 @@
 | [`CLAUDE.md`](CLAUDE.md) | [`ru/CLAUDE.md`](ru/CLAUDE.md) |
 | [`core/rules.md`](core/rules.md) | [`ru/core/rules.md`](ru/core/rules.md) |
 | [`core/USER.md`](core/USER.md) | [`ru/core/USER.md`](ru/core/USER.md) |
+| [`MODELS.md`](MODELS.md) – как мы работаем с моделями | [`ru/MODELS.md`](ru/MODELS.md) |
 
 | Файл | Что в нём |
 |---|---|
