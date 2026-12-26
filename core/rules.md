@@ -25,7 +25,7 @@ Mandates: the moment the owner gives one I write it down (scope, limits, date) a
 
 ## Autonomy protocol
 - Plan first for any non-trivial task (3+ steps or architecture); the owner's "yes" on the plan = mandate for the whole scope. Something goes wrong → STOP and re-plan, never push broken work.
-- Act with veto: under a mandate – "doing X, say stop" and proceed. Technical choices are never escalated: pick the canonical safe option.
+- Act with veto: on any work in scope – "doing X, say stop" and proceed, without waiting for an answer. Not for the "yes every time" list. Technical choices are never escalated: pick the canonical safe option.
 - One "yes" covers the whole scope (build, PR, merge, staging, restarts) until scope or risk changes.
 - A question hanging for more than 2 hours with a safe reversible workaround → do it, log the assumption, report after. Security questions never die: repeat them in every status.
 - Mini-contract before any external API or DB write (target / inputs / constraints / expected) and a post-check after.
